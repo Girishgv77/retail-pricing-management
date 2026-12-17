@@ -2,20 +2,20 @@
 
 ### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### Pricing Management
 
-![Pricing Management](screenshots/pricing-management.png)
+![Pricing Management](pricing-management.png)
 
 ### CSV Upload
 
-![CSV Upload](screenshots/csv-upload.png)
+![CSV Upload](csv-upload.png)
 
 ### Analytics
 
-![Analytics](screenshots/analytics.png)
+![Analytics](analytics.png)
 
-### Audit History
+### Upload History
 
-![Audit History](screenshots/upload-history.png)
+![upload History](upload-history.png)

@@ -19,19 +19,27 @@ The architecture and implementation documentation is in [`docs/`](docs/):
 
 The diagrams use Mermaid and render directly in GitHub Markdown.
 
+## Application Screenshots
 
-## Application screenshots
+### Dashboard
 
-Screenshots are stored in [`screenshots/`](screenshots/). Capture these from the running application using safe sample data and add the resulting PNG files before final submission:
+![Dashboard](screenshots/dashboard.png)
 
-| Screen | Screenshot |
-|---|---|
-| Pricing dashboard | `screenshots/pricing-dashboard.png` |
-| CSV upload | `screenshots/csv-upload.png` |
-| Upload history | `screenshots/upload-history.png` |
-| Edit/conflict feedback (optional) | `screenshots/edit-price-conflict.png` |
+### Pricing Management
 
-See [`screenshots/README.md`](screenshots/README.md) for capture guidance. No mock or generated UI images are presented as real application screenshots.
+![Pricing Management](screenshots/pricing-management.png)
+
+### CSV Upload
+
+![CSV Upload](screenshots/csv-upload.png)
+
+### Analytics
+
+![Analytics](screenshots/analytics.png)
+
+### upload History
+
+![upload History](screenshots/upload-history.png)
 
 ## Technology stack
 
@@ -130,7 +138,6 @@ Do not commit `.env`, credentials, database dumps, uploaded files or `node_modul
 The store filter uses a debounced MUI Autocomplete backed by `GET /api/stores?search=<term>&limit=20`. The API returns at most 20 matching stores (maximum limit 50), matches store ID or store-name prefixes, and returns the total store count separately. A selected store remains selected even when the autocomplete result page changes. This avoids downloading the complete store catalogue into the browser. The API requires at least two characters for a non-empty search.
 
 The CSV importer preloads the distinct store metadata referenced by a feed in one database query rather than looking up a store for every row. Pricing search escapes user-provided regular-expression characters before constructing MongoDB filters.
-
 
 ## Country and store filtering
 
