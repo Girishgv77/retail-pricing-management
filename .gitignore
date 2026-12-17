@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime uploads and local data
+uploads/*
+!uploads/.gitkeep
+*.log
+*.pid
+.DS_Store
+
+# Private keys and local database files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.db
+*.sqlite
+*.sqlite3
